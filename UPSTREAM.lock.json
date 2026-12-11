@@ -2,13 +2,13 @@
   "agent-browser": {
     "ref": "main",
     "repo": "https://github.com/vercel-labs/agent-browser.git",
-    "sha": "5801a50d262a4d3e1a2381996a962b22000d8289",
+    "sha": "773f26e7a8913fb424aee166bfe63a06c4a887b8",
     "trust": "high"
   },
   "anthropics-skills": {
     "ref": "main",
     "repo": "https://github.com/anthropics/skills.git",
-    "sha": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "trust": "high"
   },
   "awesome-copilot": {
@@ -20,7 +20,7 @@
   "claude-plugins-official": {
     "ref": "main",
     "repo": "https://github.com/anthropics/claude-plugins-official.git",
-    "sha": "f8c5e7a1dcb71b10cb74586224b5401f3de5db28",
+    "sha": "c976f697a0dd0ea98e9836908c6954f490674239",
     "trust": "high"
   },
   "codebase-onboarding": {
@@ -32,7 +32,7 @@
   "dotnet-skills": {
     "ref": "main",
     "repo": "https://github.com/dotnet/skills.git",
-    "sha": "586f13f8d898a60583a3364f146a3b6f5a763164",
+    "sha": "11b7f5ffa8d773555ec100c3a615a33aed62af3c",
     "trust": "high"
   },
   "mattpocock-skills": {
@@ -44,7 +44,7 @@
   "microsoft-agent-skills": {
     "ref": "main",
     "repo": "https://github.com/MicrosoftDocs/agent-skills.git",
-    "sha": "95544200a6621ee7481b253beb115ac0be701689",
+    "sha": "9b16b5c7c7716949c83fc4bbdc448e0ada7f93a3",
     "trust": "high"
   },
   "misaka-agent-skills": {
