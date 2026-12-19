@@ -14,7 +14,7 @@
   "awesome-copilot": {
     "ref": "main",
     "repo": "https://github.com/github/awesome-copilot.git",
-    "sha": "60dcb901abbd87609d93d6281f1916c22b8bbd8c",
+    "sha": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
     "trust": "low"
   },
   "claude-plugins-official": {
@@ -38,7 +38,7 @@
   "mattpocock-skills": {
     "ref": "main",
     "repo": "https://github.com/mattpocock/skills.git",
-    "sha": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
     "trust": "low"
   },
   "microsoft-agent-skills": {
@@ -50,13 +50,13 @@
   "misaka-agent-skills": {
     "ref": "main",
     "repo": "https://github.com/Misaka-Mikoto-Tech/agent-skills.git",
-    "sha": "711abaf61e1b8d770d355e05b75e9641afa7b25e",
+    "sha": "9bd797498d12088424ac4c6189e311dadfeba4f9",
     "trust": "low"
   },
   "stannard-dotnet-skills": {
     "ref": "master",
     "repo": "https://github.com/Aaronontheweb/dotnet-skills.git",
-    "sha": "5ca5db8cf25566f19d2a5dc53204d4af22b23a0d",
+    "sha": "7a5151614681a89dc2feb16132971a1ec9bf52f8",
     "trust": "low"
   }
 }
