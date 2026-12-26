@@ -272,7 +272,7 @@
         "source": "url",
         "url": "https://github.com/JuliusBrussee/caveman.git",
         "ref": "main",
-        "sha": "4bf8898b31c93326a5e5d90999241a1c15b52ed2"
+        "sha": "95227c7c981aa64e97c2398cb3d704e2612fe4b7"
       },
       "description": "Ultra-compressed communication mode: cuts ~65% of output tokens by talking like caveman while keeping technical accuracy",
       "author": {
